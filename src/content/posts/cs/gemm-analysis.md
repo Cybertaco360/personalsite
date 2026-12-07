@@ -2,7 +2,7 @@
 title: "GEMM Analysis and Error Correction"
 published: 2026-12-07
 updated: 2026-12-07
-description: "."
+description: "As the title suggests XD."
 cover: "/assets/images/thumbnails/4.png"
 coverInContent: false
 category: ["cs"]
