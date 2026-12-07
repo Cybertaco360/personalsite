@@ -201,7 +201,7 @@ For those interested in exploring GEMM beyond what I've covered in this article,
 - [OpenBLAS](https://github.com/OpenMathLib/OpenBLAS) — An open-source implementation of optimized BLAS routines, particularly useful for understanding practical GEMM optimizations.
 - [IEEE 754 Standard](https://standards.ieee.org/standard/754-2019.html) — The formal standard governing floating-point representation, rounding, and arithmetic.
 - [NVIDIA Matrix Multiplication Background](https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html) — An introduction to GPU-based matrix multiplication, memory bandwidth, arithmetic intensity, and hardware acceleration.
-- [Anatomy of High-Performance GEMM with Online Fault Tolerance on GPUs](https://dl.acm.org/action/doSearch?AllField=Anatomy+of+High-Performance+GEMM+with+Online+Fault+Tolerance+on+GPUs) — The aforementioned ACM ICS 2023 paper exploring Algorithm-Based Fault Tolerance (ABFT) in GPU-based GEMM.
+- [Anatomy of High-Performance GEMM with Online Fault Tolerance on GPUs](https://dl.acm.org/doi/10.1145/3577193.3593715) — The aforementioned ACM ICS 2023 paper exploring Algorithm-Based Fault Tolerance (ABFT) in GPU-based GEMM.
 
 Do note that this article primarily serves as a collection of my personal interpretations and mathematical derivations following some personal exploration, rather than an exhaustive technical reference. There's significantly more to GEMM optimization, particularly in cache blocking, SIMD vectorization, register tiling, parallelization, and mixed-precision computation, which I haven't covered here so... I digress. :D
 
