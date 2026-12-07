@@ -19,7 +19,7 @@ This article expresses a **personal** opinion on GEMM.
 
 *"If there's going to be anything to take away from this training session, it's that GEMM is probably the only thing worth knowing, anything else is too complex or you haven't ran into enough walls to understand yet."*
 
-> GEMM stands for "General Matrix to Matrix Multiplication"
+> GEMM stands for "GEneral Matrix Multiplication"
 
 ### Introduction
 
